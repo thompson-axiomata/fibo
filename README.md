@@ -1,3 +1,21 @@
+## Financial Industry Business Ontology · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#fibo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fibo/) · [Publisher resource](https://github.com/edmcouncil/fibo)
+
+Model financial contracts and parties in OWL. A lease agreement and the asset it covers need different identifiers.
+
+```mermaid
+flowchart LR
+    A["Borrower"] -->|"signs"| B["Loan agreement"]
+    B -->|"specifies"| C["Payment obligation"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [edmcouncil/fibo](https://github.com/edmcouncil/fibo) at [`c1a1fc127f`](https://github.com/edmcouncil/fibo/commit/c1a1fc127f159daf5b1a5ac7ba80534373b413f8). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 <img src="https://github.com/edmcouncil/html-pages/raw/develop/general/assets/img/FIBO_logo.jpg" width="200" align="right"/>
 
 # Financial Industry Business Ontology
