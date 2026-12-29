@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [edmcouncil/fibo](https://github.com/edmcouncil/fibo) at [`c1a1fc127f`](https://github.com/edmcouncil/fibo/commit/c1a1fc127f159daf5b1a5ac7ba80534373b413f8). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [edmcouncil/fibo](https://github.com/edmcouncil/fibo) at [`c1a1fc127f`](https://github.com/edmcouncil/fibo/commit/c1a1fc127f159daf5b1a5ac7ba80534373b413f8). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
