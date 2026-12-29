@@ -1,8 +1,12 @@
-## Financial Industry Business Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Financial Industry Business Ontology · Independent study guide
 
 [Explore FIBO Production in WebVOWL](https://webvowl.thompsonaxiomata.com/#fibo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#fibo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fibo/) · [Publisher resource](https://github.com/edmcouncil/fibo)
 
 2026 Q3 · 2026-10-20 · EDM Council. 156 production modules resolved through the FIBO catalog. External Commons imports are listed separately. [Publisher source](https://codeload.github.com/edmcouncil/fibo/zip/refs/tags/master_2026Q3)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Financial Industry Business Ontology (FIBO) architecture: foundations, business and commerce, instruments and markets, lifecycle and data"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/fibo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/fibo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Financial Industry Business Ontology, 32 of its best-connected classes"></a></p>
 
