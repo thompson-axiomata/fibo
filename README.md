@@ -7,6 +7,8 @@ FIBO is hosted and sponsored by the [Enterprise Data Management Council (EDM Cou
 
 FIBO is a trademark of EDM Council, Inc. It is also standardized by the [Object Management Group](https://www.omg.org/index.htm).
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 # Introduction
 
 The Financial Industry Business Ontology (FIBO) is a formal ontology that provides a common vocabulary for financial contracts and related concepts.  FIBO evolved out of concerns that arose during the 2008 financial crisis among individuals who worked together in data governance and management to address requirements for standardized terminology for regulatory reporting and other analyses.  The resulting ontology has continued to grow and evolve since its initial publication in 2014, with increasing support for use cases related to securities master data management, reporting, and risk analysis and management. 
