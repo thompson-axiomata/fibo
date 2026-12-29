@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/fibo/) · 2,225 classes, 766 properties |
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/fibo/) · 2,207 classes, 762 properties |
 | **Persistent IRI** | <https://spec.edmcouncil.org/fibo/ontology/AboutFIBOProd/> (publisher namespace) |
 | **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/fibo> |
 | **Atlas record** | <https://thompsonaxiomata.com/atlas/record/fibo/> |
