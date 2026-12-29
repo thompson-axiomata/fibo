@@ -1,6 +1,6 @@
 ## Financial Industry Business Ontology · Independent study guide
 
-[Explore FIBO Production in WebVOWL](https://webvowl.thompsonaxiomata.com/#fibo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#fibo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fibo/) · [Publisher resource](https://github.com/edmcouncil/fibo)
+[Explore FIBO Production in WebVOWL](https://webvowl.thompsonaxiomata.com/#fibo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#fibo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fibo/) · [Publisher resource](https://github.com/edmcouncil/fibo) · [Official documentation](https://spec.edmcouncil.org/fibo/)
 
 2026 Q3 · 2026-10-20 · EDM Council. 156 production modules resolved through the FIBO catalog. External Commons imports are listed separately. [Publisher source](https://codeload.github.com/edmcouncil/fibo/zip/refs/tags/master_2026Q3)
 
