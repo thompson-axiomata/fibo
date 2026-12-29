@@ -4,6 +4,16 @@
 
 2026 Q3 · 2026-10-20 · EDM Council. 156 production modules resolved through the FIBO catalog. External Commons imports are listed separately. [Publisher source](https://codeload.github.com/edmcouncil/fibo/zip/refs/tags/master_2026Q3)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/fibo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/fibo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Financial Industry Business Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/fibo/) · 2,225 classes, 766 properties |
+| **Persistent IRI** | <https://spec.edmcouncil.org/fibo/ontology/AboutFIBOProd/> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/fibo> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/fibo/> |
+| **License** | [MIT (production entry point)](https://raw.githubusercontent.com/edmcouncil/fibo/master_2026Q3/AboutFIBOProd.rdf) |
+
 Model financial contracts and parties in OWL. A lease agreement and the asset it covers need different identifiers.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [edmcouncil/fibo](https://github.com/edmcouncil/fibo) at [`c1a1fc127f`](https://github.com/edmcouncil/fibo/commit/c1a1fc127f159daf5b1a5ac7ba80534373b413f8). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/fibo/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=fibo">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=fibo">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=fibo">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=fibo">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=fibo">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=fibo">Book a call</a></p>
 
 ---
 
